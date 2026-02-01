@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "avayam-purple-agent"
+version = "0.1.0"
+authors = [
+  { name="Avayam Team", email="team@avayam.dev" },
+]
+description = "Purple Agent for Vulnerability Repair Benchmark"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic",
+    "fastapi",
+    "uvicorn",
+    "openai",
+    "anthropic",
+    "google-generativeai"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/amdravidranjan/Avayam-Purple-agent"
